@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.htbzthtdht-byte.autoclicker",
+  "name": "Auto clicker",
+  "version": "1.0.0",
+  "author": "htbzthtdht-byte",
+  "license": "MIT",
+  "description": "Start and stop timed mouse clicks from the bar, with button, pace, repeat, and position controls.",
+  "kinds": ["bar-widget", "service"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml",
+    "service": "Service.qml"
+  },
+  "barWidget": {
+    "displayName": "Auto clicker",
+    "description": "Timed mouse clicks with a control panel",
+    "category": "Utilities",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
